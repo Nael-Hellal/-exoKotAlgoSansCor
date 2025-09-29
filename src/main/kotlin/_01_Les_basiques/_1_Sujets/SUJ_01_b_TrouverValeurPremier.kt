@@ -19,7 +19,10 @@ import _10_Demos_et_tests.testerEnLot
  */
 
 fun findFirstValue(value: Number, list: List<Number>): Int {
-    // A COMPLETER ICI
+    for (i in 0..list.lastIndex) {
+        if (value == list[i]) return i
+
+    }
     return -1
 }
 
